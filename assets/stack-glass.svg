@@ -1,40 +1,48 @@
-<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070A16" />
-      <stop offset="100%" stop-color="#0E1428" />
+    <linearGradient id="bg2" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="55%" stop-color="#07152B" />
+      <stop offset="100%" stop-color="#0A2142" />
     </linearGradient>
-    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+    <linearGradient id="panelGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B2242" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#1E40AF" stop-opacity="0.35" />
     </linearGradient>
   </defs>
 
-  <rect width="900" height="210" rx="20" fill="url(#bg2)" />
-  <circle cx="140" cy="180" r="120" fill="#06B6D4" fill-opacity="0.14" />
-  <circle cx="760" cy="40" r="130" fill="#8B5CF6" fill-opacity="0.16" />
+  <rect width="900" height="200" rx="18" fill="url(#bg2)" />
+  <circle cx="160" cy="180" r="140" fill="#0284C7" fill-opacity="0.14" />
+  <circle cx="760" cy="25" r="150" fill="#38BDF8" fill-opacity="0.12" />
 
-  <!-- Card 1: FiveM Engineering -->
-  <rect x="24" y="24" width="270" height="162" rx="16" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" />
-  <text x="44" y="56" fill="#38BDF8" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">FIVEM ENGINEERING</text>
-  <text x="44" y="88" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Cfx.re / Lua &amp; JS</text>
-  <text x="44" y="114" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Glassmorphic NUI</text>
-  <text x="44" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• oxmysql / Optimized SQL</text>
-  <text x="44" y="166" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">0.00ms idle resmon focus</text>
+  <!-- Card 01 -->
+  <rect x="24" y="20" width="272" height="160" rx="14" fill="url(#panelGlass)" stroke="url(#panelStroke)" stroke-width="1.2" />
+  <text x="44" y="48" fill="#38BDF8" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em">01 / FIVEM RUNTIME</text>
+  <line x1="44" y1="59" x2="276" y2="59" stroke="#38BDF8" stroke-opacity="0.16" />
+  <text x="44" y="84" fill="#F1F5F9" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Cfx.re · Lua &amp; JS</text>
+  <text x="44" y="108" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">Glassmorphic NUI Pipelines</text>
+  <text x="44" y="132" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">oxmysql · Net State Sync</text>
+  <text x="44" y="159" fill="#7DD3FC" font-family="'SF Mono', Consolas, monospace" font-size="11.5">resmon: 0.00ms idle</text>
 
-  <!-- Card 2: JS & Web Core -->
-  <rect x="315" y="24" width="270" height="162" rx="16" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" />
-  <text x="335" y="56" fill="#C084FC" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">JAVASCRIPT &amp; CORE</text>
-  <text x="335" y="88" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Node.js / ESM Runtime</text>
-  <text x="335" y="114" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• TypeScript &amp; React</text>
-  <text x="335" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• REST / WebSockets</text>
-  <text x="335" y="166" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Clean, zero-bloat systems</text>
+  <!-- Card 02 -->
+  <rect x="314" y="20" width="272" height="160" rx="14" fill="url(#panelGlass)" stroke="url(#panelStroke)" stroke-width="1.2" />
+  <text x="334" y="48" fill="#7DD3FC" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em">02 / JS &amp; WEB STACK</text>
+  <line x1="334" y1="59" x2="566" y2="59" stroke="#38BDF8" stroke-opacity="0.16" />
+  <text x="334" y="84" fill="#F1F5F9" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Node.js ESM · TypeScript</text>
+  <text x="334" y="108" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">React · Modern CSS Systems</text>
+  <text x="334" y="132" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">REST APIs · WebSockets</text>
+  <text x="334" y="159" fill="#7DD3FC" font-family="'SF Mono', Consolas, monospace" font-size="11.5">arch: zero-bloat</text>
 
-  <!-- Card 3: txha Language -->
-  <rect x="606" y="24" width="270" height="162" rx="16" fill="url(#cardGlass)" stroke="#34D399" stroke-opacity="0.35" />
-  <text x="626" y="56" fill="#34D399" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">CREATOR OF TXHA</text>
-  <text x="626" y="88" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Lexer + AST Parser</text>
-  <text x="626" y="114" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Pipe |&gt; &amp; Closures</text>
-  <text x="626" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Built-in Event Bus</text>
-  <text x="626" y="166" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">CLI + REPL + Web Sandbox</text>
+  <!-- Card 03 -->
+  <rect x="604" y="20" width="272" height="160" rx="14" fill="url(#panelGlass)" stroke="url(#panelStroke)" stroke-width="1.2" />
+  <text x="624" y="48" fill="#93C5FD" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em">03 / TXHA LANGUAGE</text>
+  <line x1="624" y1="59" x2="856" y2="59" stroke="#38BDF8" stroke-opacity="0.16" />
+  <text x="624" y="84" fill="#F1F5F9" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Lexer + Recursive AST</text>
+  <text x="624" y="108" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">Lexical Scope &amp; Closures</text>
+  <text x="624" y="132" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">Pipe |&gt; &amp; Built-in Event Bus</text>
+  <text x="624" y="159" fill="#7DD3FC" font-family="'SF Mono', Consolas, monospace" font-size="11.5">target: CLI · REPL · Web</text>
 </svg>
