@@ -370,6 +370,121 @@ on("fx:ready", (ms) => {
 emit("fx:ready", 0.01)
 ```
 
+```aura width=860 height=176 align=center link="https://godwontsave.github.io/txha/donate/"
+<div style={{
+  width: '100%',
+  height: '100%',
+  display: 'flex',
+  flexDirection: 'column',
+  justifyContent: 'space-between',
+  padding: '18px 24px',
+  fontFamily: 'Inter',
+  position: 'relative',
+  overflow: 'hidden'
+}}>
+  <svg width="860" height="176" viewBox="0 0 860 176" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <radialGradient id="dAmber1" cx="8%" cy="0%" r="55%">
+        <stop offset="0%" stopColor="rgba(250, 204, 21, 0.28)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
+      </radialGradient>
+      <radialGradient id="dAmber2" cx="92%" cy="100%" r="55%">
+        <stop offset="0%" stopColor="rgba(234, 179, 8, 0.24)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
+      </radialGradient>
+      <linearGradient id="dChamfer" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#FDE047" stopOpacity="0.88" />
+        <stop offset="50%" stopColor="#713F12" stopOpacity="0.5" />
+        <stop offset="100%" stopColor="#FACC15" stopOpacity="0.88" />
+      </linearGradient>
+    </defs>
+    <path d="M 16,2 L 844,2 L 858,16 L 858,160 L 844,174 L 16,174 L 2,160 L 2,16 Z" fill="#060502" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,160 L 844,174 L 16,174 L 2,160 L 2,16 Z" fill="url(#dAmber1)" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,160 L 844,174 L 16,174 L 2,160 L 2,16 Z" fill="url(#dAmber2)" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,160 L 844,174 L 16,174 L 2,160 L 2,16 Z" fill="none" stroke="url(#dChamfer)" strokeWidth="1.5" />
+  </svg>
+
+  <div style={{
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center'
+  }}>
+    <div style={{ display: 'flex', alignItems: 'center' }}>
+      <span style={{ color: '#FACC15', fontSize: 12, fontWeight: 700, marginRight: 8 }}>/</span>
+      <span style={{ color: '#E7E5E4', fontSize: 11, fontWeight: 700, letterSpacing: '1.4px' }}>
+        DONATE ME · CRYPTO SUPPORT
+      </span>
+    </div>
+    <span style={{
+      color: '#FEF08A',
+      fontSize: 10.5,
+      fontWeight: 700,
+      letterSpacing: '0.8px',
+      padding: '4px 10px',
+      borderRadius: 4,
+      background: '#1C1404',
+      border: '1px solid rgba(250, 204, 21, 0.5)'
+    }}>
+      OPEN DONATE PAGE &gt;
+    </span>
+  </div>
+
+  <div style={{
+    display: 'flex',
+    gap: 14
+  }}>
+    <div style={{
+      flex: 1,
+      display: 'flex',
+      alignItems: 'center',
+      padding: '12px 14px',
+      borderRadius: 6,
+      background: 'rgba(8, 7, 3, 0.92)',
+      border: '1px solid rgba(234, 179, 8, 0.34)'
+    }}>
+      <svg width="32" height="32" viewBox="0 0 36 36" style={{ marginRight: 12 }}>
+        <circle cx="18" cy="18" r="17" fill="#171104" stroke="#F7931A" strokeWidth="1.5" />
+        <path d="M22.9 15.8c.3-2-1.2-3.1-3.3-3.8l.7-2.7-1.6-.4-.7 2.6c-.4-.1-.9-.2-1.3-.3l.7-2.6-1.6-.4-.7 2.7c-.3-.1-.7-.2-1-.2l-2.2-.6-.4 1.7s1.2.3 1.2.3c.7.2.8.6.8 1l-.8 3.2c0 .1.1.1.1.1l-.1 0-1.1 4.4c-.1.2-.3.5-.8.4 0 0-1.2-.3-1.2-.3l-.8 1.9 2.1.5c.4.1.8.2 1.2.3l-.7 2.7 1.6.4.7-2.7c.4.1.9.2 1.3.3l-.7 2.7 1.6.4.7-2.7c2.8.5 4.9.3 5.8-2.2.7-2-.1-3.2-1.5-4 1.1-.2 1.9-.9 2.1-2.3zm-3.8 5.2c-.5 2-4 .9-5.1.7l.9-3.7c1.1.3 4.7.8 4.2 3zm.5-5.3c-.5 1.8-3.4.9-4.3.7l.8-3.3c1 .2 4 .7 3.5 2.6z" fill="#F7931A" />
+      </svg>
+      <div style={{ display: 'flex', flexDirection: 'column' }}>
+        <span style={{ color: '#FACC15', fontSize: 10.5, fontWeight: 700, letterSpacing: '1px', marginBottom: 4 }}>BITCOIN · BTC</span>
+        <span style={{ color: '#F5F5F4', fontSize: 11, fontWeight: 400 }}>bc1qcs4j7ts0pa39nqpgjgw8e8g4vy5c7z50wn7943</span>
+      </div>
+    </div>
+
+    <div style={{
+      flex: 1,
+      display: 'flex',
+      alignItems: 'center',
+      padding: '12px 14px',
+      borderRadius: 6,
+      background: 'rgba(8, 7, 3, 0.92)',
+      border: '1px solid rgba(234, 179, 8, 0.34)'
+    }}>
+      <svg width="32" height="32" viewBox="0 0 36 36" style={{ marginRight: 12 }}>
+        <circle cx="18" cy="18" r="17" fill="#0B1320" stroke="#38BDF8" strokeWidth="1.5" />
+        <path d="M16.9 10.2h3.7l-1.5 5.6 2-.7-.6 2.1-2 .7-1.2 4.5h6.5l-.7 2.8H12.4l1.7-6.3-1.7.6.6-2.1 1.7-.6 2.2-6.6z" fill="#38BDF8" />
+      </svg>
+      <div style={{ display: 'flex', flexDirection: 'column' }}>
+        <span style={{ color: '#38BDF8', fontSize: 10.5, fontWeight: 700, letterSpacing: '1px', marginBottom: 4 }}>LITECOIN · LTC</span>
+        <span style={{ color: '#F5F5F4', fontSize: 11, fontWeight: 400 }}>ltc1qr6tngcuwafykgle7q8kp533xuvqfu4yz9w9x4e</span>
+      </div>
+    </div>
+  </div>
+
+  <div style={{
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    fontSize: 10.5,
+    color: '#A8A29E'
+  }}>
+    <span>&gt;&gt; Click card to copy addresses on godwontsave.github.io/txha/donate</span>
+    <span style={{ color: '#EAB308', fontWeight: 700 }}>BECH32 SEGWIT</span>
+  </div>
+</div>
+```
+
 ```aura width=860 height=28 align=center link="https://github.com/godwontsave/txha"
 <div style={{
   display: 'flex',
