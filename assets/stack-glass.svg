@@ -1,0 +1,40 @@
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A16" />
+      <stop offset="100%" stop-color="#0E1428" />
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="210" rx="20" fill="url(#bg2)" />
+  <circle cx="140" cy="180" r="120" fill="#06B6D4" fill-opacity="0.14" />
+  <circle cx="760" cy="40" r="130" fill="#8B5CF6" fill-opacity="0.16" />
+
+  <!-- Card 1: FiveM Engineering -->
+  <rect x="24" y="24" width="270" height="162" rx="16" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" />
+  <text x="44" y="56" fill="#38BDF8" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">FIVEM ENGINEERING</text>
+  <text x="44" y="88" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Cfx.re / Lua &amp; JS</text>
+  <text x="44" y="114" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Glassmorphic NUI</text>
+  <text x="44" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• oxmysql / Optimized SQL</text>
+  <text x="44" y="166" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">0.00ms idle resmon focus</text>
+
+  <!-- Card 2: JS & Web Core -->
+  <rect x="315" y="24" width="270" height="162" rx="16" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" />
+  <text x="335" y="56" fill="#C084FC" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">JAVASCRIPT &amp; CORE</text>
+  <text x="335" y="88" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Node.js / ESM Runtime</text>
+  <text x="335" y="114" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• TypeScript &amp; React</text>
+  <text x="335" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• REST / WebSockets</text>
+  <text x="335" y="166" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Clean, zero-bloat systems</text>
+
+  <!-- Card 3: txha Language -->
+  <rect x="606" y="24" width="270" height="162" rx="16" fill="url(#cardGlass)" stroke="#34D399" stroke-opacity="0.35" />
+  <text x="626" y="56" fill="#34D399" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">CREATOR OF TXHA</text>
+  <text x="626" y="88" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Lexer + AST Parser</text>
+  <text x="626" y="114" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Pipe |&gt; &amp; Closures</text>
+  <text x="626" y="140" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13">• Built-in Event Bus</text>
+  <text x="626" y="166" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">CLI + REPL + Web Sandbox</text>
+</svg>
