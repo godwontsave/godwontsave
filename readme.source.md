@@ -2,7 +2,6 @@
 <div style={{
   width: '100%',
   height: '100%',
-  background: '#000000',
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'space-between',
@@ -86,7 +85,7 @@
         fontWeight: 700,
         marginLeft: 12
       }}>
-        &gt; {github?.user?.name || 'txhaweb'}
+        &gt; {github?.user?.name && github.user.name !== (github?.user?.login || 'godwontsave') ? github.user.name : 'txhaweb'}
       </span>
     </div>
 
@@ -178,7 +177,6 @@
 <div style={{
   width: '100%',
   height: '100%',
-  background: '#000000',
   display: 'flex',
   padding: '18px 20px',
   gap: 14,
