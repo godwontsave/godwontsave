@@ -1,129 +1,123 @@
-```aura width=860 height=252 align=center
+```aura width=860 height=260 align=center
 <div style={{
   width: '100%',
   height: '100%',
-  background: 'linear-gradient(135deg, #030712 0%, #07152B 52%, #0B2447 100%)',
+  background: '#000000',
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'space-between',
   padding: '28px 34px',
   fontFamily: 'Inter',
   position: 'relative',
-  overflow: 'hidden',
-  borderRadius: 16,
-  border: '1px solid rgba(125, 211, 252, 0.24)'
+  overflow: 'hidden'
 }}>
   <style>{`
-    @keyframes drift-a {
-      0%, 100% { transform: translate(0px, 0px); opacity: 0.78; }
-      50% { transform: translate(-180px, 18px); opacity: 1; }
+    @keyframes rim-pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
     }
-    @keyframes drift-b {
-      0%, 100% { transform: translate(0px, 0px); opacity: 0.65; }
-      50% { transform: translate(160px, -16px); opacity: 0.95; }
-    }
-    @keyframes pulse-c {
-      0%, 100% { transform: scale(1); opacity: 0.55; }
-      50% { transform: scale(1.18); opacity: 0.85; }
-    }
-    #glow-sky { animation: drift-a 11s ease-in-out infinite; }
-    #glow-cobalt { animation: drift-b 14s ease-in-out infinite; }
-    #glow-deep { animation: pulse-c 9s ease-in-out infinite; }
+    #amber-rim-top { animation: rim-pulse 7s ease-in-out infinite; }
+    #amber-rim-bot { animation: rim-pulse 9s ease-in-out infinite; }
   `}</style>
 
-  <svg width="860" height="252" style={{ position: 'absolute', top: 0, left: 0 }}>
+  <svg width="860" height="260" viewBox="0 0 860 260" style={{ position: 'absolute', top: 0, left: 0 }}>
     <defs>
-      <radialGradient id="skyAura" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="rgba(56, 189, 248, 0.42)" />
-        <stop offset="48%" stopColor="rgba(2, 132, 199, 0.18)" />
-        <stop offset="75%" stopColor="rgba(2, 132, 199, 0)" />
+      <radialGradient id="goldTopLeft" cx="10%" cy="0%" r="55%">
+        <stop offset="0%" stopColor="rgba(250, 204, 21, 0.34)" />
+        <stop offset="45%" stopColor="rgba(161, 98, 7, 0.14)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
       </radialGradient>
-      <radialGradient id="cobaltAura" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="rgba(37, 99, 235, 0.45)" />
-        <stop offset="50%" stopColor="rgba(29, 78, 216, 0.18)" />
-        <stop offset="75%" stopColor="rgba(29, 78, 216, 0)" />
+      <radialGradient id="goldRight" cx="95%" cy="35%" r="55%">
+        <stop offset="0%" stopColor="rgba(234, 179, 8, 0.32)" />
+        <stop offset="48%" stopColor="rgba(133, 77, 14, 0.14)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
       </radialGradient>
-      <radialGradient id="iceAura" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="rgba(125, 211, 252, 0.28)" />
-        <stop offset="70%" stopColor="rgba(125, 211, 252, 0)" />
+      <radialGradient id="goldBottom" cx="55%" cy="100%" r="55%">
+        <stop offset="0%" stopColor="rgba(202, 138, 4, 0.28)" />
+        <stop offset="55%" stopColor="rgba(113, 63, 18, 0.10)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
       </radialGradient>
+      <linearGradient id="chamferBorder" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#FDE047" stopOpacity="0.9" />
+        <stop offset="28%" stopColor="#854D0E" stopOpacity="0.55" />
+        <stop offset="68%" stopColor="#CA8A04" stopOpacity="0.7" />
+        <stop offset="100%" stopColor="#FACC15" stopOpacity="0.95" />
+      </linearGradient>
     </defs>
-    <ellipse id="glow-sky" cx="710" cy="48" rx="260" ry="150" fill="url(#skyAura)" />
-    <ellipse id="glow-cobalt" cx="170" cy="220" rx="280" ry="160" fill="url(#cobaltAura)" />
-    <ellipse id="glow-deep" cx="460" cy="130" rx="200" ry="110" fill="url(#iceAura)" />
+
+    <path d="M 18,2 L 842,2 L 858,18 L 858,242 L 842,258 L 18,258 L 2,242 L 2,18 Z" fill="#060502" />
+    <path id="amber-rim-top" d="M 18,2 L 842,2 L 858,18 L 858,242 L 842,258 L 18,258 L 2,242 L 2,18 Z" fill="url(#goldTopLeft)" />
+    <path d="M 18,2 L 842,2 L 858,18 L 858,242 L 842,258 L 18,258 L 2,242 L 2,18 Z" fill="url(#goldRight)" />
+    <path id="amber-rim-bot" d="M 18,2 L 842,2 L 858,18 L 858,242 L 842,258 L 18,258 L 2,242 L 2,18 Z" fill="url(#goldBottom)" />
+    <path d="M 18,2 L 842,2 L 858,18 L 858,242 L 842,258 L 18,258 L 2,242 L 2,18 Z" fill="none" stroke="url(#chamferBorder)" strokeWidth="1.6" />
+    <path d="M 21,6 L 839,6 L 854,21 L 854,239 L 839,254 L 21,254 L 6,239 L 6,21 Z" fill="none" stroke="rgba(250, 204, 21, 0.14)" strokeWidth="1" />
   </svg>
 
   <div style={{
     display: 'flex',
     flexDirection: 'column',
-    width: 470
+    width: 472
   }}>
     <div style={{ display: 'flex', alignItems: 'center', marginBottom: 14 }}>
-      <div style={{
-        width: 3,
-        height: 18,
-        borderRadius: 2,
-        background: 'linear-gradient(180deg, #7DD3FC, #2563EB)',
-        marginRight: 10
-      }} />
+      <span style={{ color: '#FACC15', fontSize: 12, fontWeight: 700, marginRight: 8 }}>/</span>
       <span style={{
-        color: '#7DD3FC',
+        color: '#E7E5E4',
         fontSize: 11,
         fontWeight: 700,
-        letterSpacing: '1.8px'
+        letterSpacing: '1.6px'
       }}>
-        FIVEM &amp; SYSTEMS DEVELOPER · WSTUDIOS
+        PROFILE / FIVEM DEVELOPMENT / WSTUDIOS
       </span>
     </div>
 
     <div style={{ display: 'flex', alignItems: 'baseline', marginBottom: 10 }}>
       <span style={{
-        color: '#F8FAFC',
+        color: '#FAFAFA',
         fontSize: 38,
         fontWeight: 700,
-        letterSpacing: '-1.2px',
+        letterSpacing: '-1px',
         lineHeight: 1
       }}>
-        {github?.user?.name || 'txhaweb'}
+        {github?.user?.login || 'godwontsave'}
       </span>
       <span style={{
-        color: '#38BDF8',
-        fontSize: 18,
-        fontWeight: 400,
+        color: '#EAB308',
+        fontSize: 16,
+        fontWeight: 700,
         marginLeft: 12
       }}>
-        @{github?.user?.login || 'godwontsave'}
+        &gt; {github?.user?.name || 'txhaweb'}
       </span>
     </div>
 
     <div style={{
       display: 'flex',
-      color: '#94A3B8',
-      fontSize: 14,
+      color: '#A8A29E',
+      fontSize: 13.5,
       fontWeight: 400,
-      lineHeight: 1.4,
-      marginBottom: 20
+      lineHeight: 1.45,
+      marginBottom: 18
     }}>
       Cfx.re runtime architecture, low-overhead NUI &amp; the pure-JS txha interpreter.
     </div>
 
     <div style={{
       display: 'flex',
-      borderTop: '1px solid rgba(56, 189, 248, 0.16)',
+      borderTop: '1px solid rgba(234, 179, 8, 0.24)',
       paddingTop: 14,
-      gap: 28
+      gap: 32
     }}>
       <div style={{ display: 'flex', flexDirection: 'column' }}>
-        <span style={{ color: '#64748B', fontSize: 10, fontWeight: 700, letterSpacing: '0.8px' }}>RUNTIME</span>
-        <span style={{ color: '#E0F2FE', fontSize: 13, fontWeight: 700, marginTop: 3 }}>Lua · Node.js ESM</span>
+        <span style={{ color: '#78716C', fontSize: 10, fontWeight: 700, letterSpacing: '0.9px' }}>RUNTIME</span>
+        <span style={{ color: '#F5F5F4', fontSize: 13, fontWeight: 700, marginTop: 3 }}>Lua · Node.js ESM</span>
       </div>
       <div style={{ display: 'flex', flexDirection: 'column' }}>
-        <span style={{ color: '#64748B', fontSize: 10, fontWeight: 700, letterSpacing: '0.8px' }}>LANGUAGE</span>
-        <span style={{ color: '#E0F2FE', fontSize: 13, fontWeight: 700, marginTop: 3 }}>txha-lang v1.0</span>
+        <span style={{ color: '#78716C', fontSize: 10, fontWeight: 700, letterSpacing: '0.9px' }}>LANGUAGE</span>
+        <span style={{ color: '#F5F5F4', fontSize: 13, fontWeight: 700, marginTop: 3 }}>txha-lang v1.0</span>
       </div>
       <div style={{ display: 'flex', flexDirection: 'column' }}>
-        <span style={{ color: '#64748B', fontSize: 10, fontWeight: 700, letterSpacing: '0.8px' }}>BASE</span>
-        <span style={{ color: '#E0F2FE', fontSize: 13, fontWeight: 700, marginTop: 3 }}>Mersin, TR</span>
+        <span style={{ color: '#78716C', fontSize: 10, fontWeight: 700, letterSpacing: '0.9px' }}>BASE</span>
+        <span style={{ color: '#F5F5F4', fontSize: 13, fontWeight: 700, marginTop: 3 }}>Mersin, TR</span>
       </div>
     </div>
   </div>
@@ -131,141 +125,143 @@
   <div style={{
     display: 'flex',
     flexDirection: 'column',
-    width: 296,
-    height: 184,
-    borderRadius: 12,
-    background: 'rgba(4, 11, 24, 0.84)',
-    border: '1px solid rgba(56, 189, 248, 0.24)',
+    width: 292,
+    height: 196,
+    borderRadius: 6,
+    background: 'rgba(8, 7, 3, 0.92)',
+    border: '1px solid rgba(234, 179, 8, 0.38)',
     overflow: 'hidden'
   }}>
     <div style={{
       display: 'flex',
       justifyContent: 'space-between',
       alignItems: 'center',
-      padding: '9px 14px',
-      background: 'rgba(11, 31, 58, 0.65)',
-      borderBottom: '1px solid rgba(56, 189, 248, 0.14)'
+      padding: '10px 16px',
+      borderBottom: '1px solid rgba(234, 179, 8, 0.3)'
     }}>
-      <span style={{ color: '#7DD3FC', fontSize: 11, fontWeight: 700 }}>runtime.txha</span>
-      <span style={{ color: '#38BDF8', fontSize: 10, fontWeight: 700 }}>ESM</span>
+      <span style={{ color: '#E7E5E4', fontSize: 11, fontWeight: 700, letterSpacing: '1.2px' }}>TXHA CORE</span>
+      <span style={{ color: '#FACC15', fontSize: 13, fontWeight: 700 }}>V1.0</span>
     </div>
     <div style={{
       display: 'flex',
       flexDirection: 'column',
-      padding: '14px 16px',
-      gap: 7,
+      padding: '12px 16px',
+      gap: 9,
       fontSize: 12
     }}>
-      <div style={{ display: 'flex' }}>
-        <span style={{ color: '#475569', width: 22 }}>01</span>
-        <span style={{ color: '#7DD3FC', fontWeight: 700 }}>const</span>
-        <span style={{ color: '#F1F5F9', marginLeft: 6 }}>core = &quot;txha&quot;</span>
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <span style={{ color: '#CA8A04', fontWeight: 700, marginRight: 10 }}>&gt;&gt;</span>
+        <span style={{ color: '#D6D3D1' }}>Lexer &amp; Recursive AST</span>
       </div>
-      <div style={{ display: 'flex' }}>
-        <span style={{ color: '#475569', width: 22 }}>02</span>
-        <span style={{ color: '#E0F2FE' }}>core |&gt; upper |&gt; print</span>
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <span style={{ color: '#CA8A04', fontWeight: 700, marginRight: 10 }}>&gt;&gt;</span>
+        <span style={{ color: '#D6D3D1' }}>Lexical Closures &amp; Pipe |&gt;</span>
       </div>
-      <div style={{ display: 'flex' }}>
-        <span style={{ color: '#475569', width: 22 }}>03</span>
-        <span style={{ color: '#38BDF8', fontWeight: 700 }}>on</span>
-        <span style={{ color: '#CBD5E1' }}>(&quot;fx:tick&quot;, (ms) =&gt; &#123;</span>
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <span style={{ color: '#CA8A04', fontWeight: 700, marginRight: 10 }}>&gt;&gt;</span>
+        <span style={{ color: '#D6D3D1' }}>Event Bus · on / emit</span>
       </div>
-      <div style={{ display: 'flex' }}>
-        <span style={{ color: '#475569', width: 22 }}>04</span>
-        <span style={{ color: '#93C5FD', marginLeft: 14 }}>return ms &lt;= 0.01</span>
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <span style={{ color: '#CA8A04', fontWeight: 700, marginRight: 10 }}>&gt;&gt;</span>
+        <span style={{ color: '#D6D3D1' }}>CLI · REPL · Terminal TUI</span>
       </div>
-      <div style={{ display: 'flex' }}>
-        <span style={{ color: '#475569', width: 22 }}>05</span>
-        <span style={{ color: '#CBD5E1' }}>&#125;)</span>
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <span style={{ color: '#CA8A04', fontWeight: 700, marginRight: 10 }}>&gt;&gt;</span>
+        <span style={{ color: '#D6D3D1' }}>0.00ms NUI focus</span>
       </div>
     </div>
   </div>
 </div>
 ```
 
-```aura width=860 height=188 align=center
+```aura width=860 height=192 align=center
 <div style={{
   width: '100%',
   height: '100%',
-  background: 'linear-gradient(135deg, #030712 0%, #07152B 55%, #0A2142 100%)',
+  background: '#000000',
   display: 'flex',
-  padding: 18,
-  gap: 16,
+  padding: '18px 20px',
+  gap: 14,
   fontFamily: 'Inter',
   position: 'relative',
-  overflow: 'hidden',
-  borderRadius: 16,
-  border: '1px solid rgba(125, 211, 252, 0.2)'
+  overflow: 'hidden'
 }}>
-  <svg width="860" height="188" style={{ position: 'absolute', top: 0, left: 0 }}>
+  <svg width="860" height="192" viewBox="0 0 860 192" style={{ position: 'absolute', top: 0, left: 0 }}>
     <defs>
-      <radialGradient id="sGlow1" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="rgba(2, 132, 199, 0.28)" />
-        <stop offset="70%" stopColor="rgba(2, 132, 199, 0)" />
+      <radialGradient id="sAmber1" cx="12%" cy="100%" r="55%">
+        <stop offset="0%" stopColor="rgba(234, 179, 8, 0.28)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
       </radialGradient>
-      <radialGradient id="sGlow2" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="rgba(56, 189, 248, 0.22)" />
-        <stop offset="70%" stopColor="rgba(56, 189, 248, 0)" />
+      <radialGradient id="sAmber2" cx="88%" cy="0%" r="55%">
+        <stop offset="0%" stopColor="rgba(250, 204, 21, 0.24)" />
+        <stop offset="100%" stopColor="rgba(6, 5, 2, 0)" />
       </radialGradient>
+      <linearGradient id="sChamfer" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#FACC15" stopOpacity="0.82" />
+        <stop offset="50%" stopColor="#713F12" stopOpacity="0.45" />
+        <stop offset="100%" stopColor="#EAB308" stopOpacity="0.82" />
+      </linearGradient>
     </defs>
-    <circle cx="150" cy="170" r="140" fill="url(#sGlow1)" />
-    <circle cx="740" cy="24" r="150" fill="url(#sGlow2)" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,176 L 844,190 L 16,190 L 2,176 L 2,16 Z" fill="#060502" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,176 L 844,190 L 16,190 L 2,176 L 2,16 Z" fill="url(#sAmber1)" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,176 L 844,190 L 16,190 L 2,176 L 2,16 Z" fill="url(#sAmber2)" />
+    <path d="M 16,2 L 844,2 L 858,16 L 858,176 L 844,190 L 16,190 L 2,176 L 2,16 Z" fill="none" stroke="url(#sChamfer)" strokeWidth="1.5" />
   </svg>
 
   <div style={{
     flex: 1,
     display: 'flex',
     flexDirection: 'column',
-    padding: '16px 18px',
-    borderRadius: 12,
-    background: 'rgba(11, 34, 66, 0.45)',
-    border: '1px solid rgba(125, 211, 252, 0.2)'
+    padding: '15px 17px',
+    borderRadius: 6,
+    background: 'rgba(8, 7, 3, 0.9)',
+    border: '1px solid rgba(234, 179, 8, 0.28)'
   }}>
-    <span style={{ color: '#38BDF8', fontSize: 10, fontWeight: 700, letterSpacing: '1.2px', marginBottom: 8 }}>01 / FIVEM RUNTIME</span>
-    <div style={{ height: 1, background: 'rgba(56, 189, 248, 0.16)', marginBottom: 12 }} />
-    <span style={{ color: '#F1F5F9', fontSize: 14, fontWeight: 700, marginBottom: 6 }}>Cfx.re · Lua &amp; JS</span>
-    <span style={{ color: '#CBD5E1', fontSize: 12.5, marginBottom: 5 }}>Glassmorphic NUI Pipelines</span>
-    <span style={{ color: '#CBD5E1', fontSize: 12.5, marginBottom: 14 }}>oxmysql · Net State Sync</span>
-    <span style={{ color: '#7DD3FC', fontSize: 11, fontWeight: 700 }}>resmon: 0.00ms idle</span>
+    <span style={{ color: '#FACC15', fontSize: 10.5, fontWeight: 700, letterSpacing: '1.2px', marginBottom: 8 }}>01 / FIVEM RUNTIME</span>
+    <div style={{ height: 1, background: 'rgba(234, 179, 8, 0.22)', marginBottom: 11 }} />
+    <span style={{ color: '#FAFAFA', fontSize: 13.5, fontWeight: 700, marginBottom: 6 }}>Cfx.re · Lua &amp; JS</span>
+    <span style={{ color: '#D6D3D1', fontSize: 12, marginBottom: 5 }}>&gt;&gt; Low-overhead NUI Systems</span>
+    <span style={{ color: '#D6D3D1', fontSize: 12, marginBottom: 13 }}>&gt;&gt; oxmysql · Net State Sync</span>
+    <span style={{ color: '#EAB308', fontSize: 11, fontWeight: 700 }}>resmon: 0.00ms idle</span>
   </div>
 
   <div style={{
     flex: 1,
     display: 'flex',
     flexDirection: 'column',
-    padding: '16px 18px',
-    borderRadius: 12,
-    background: 'rgba(11, 34, 66, 0.45)',
-    border: '1px solid rgba(125, 211, 252, 0.2)'
+    padding: '15px 17px',
+    borderRadius: 6,
+    background: 'rgba(8, 7, 3, 0.9)',
+    border: '1px solid rgba(234, 179, 8, 0.28)'
   }}>
-    <span style={{ color: '#7DD3FC', fontSize: 10, fontWeight: 700, letterSpacing: '1.2px', marginBottom: 8 }}>02 / JS &amp; WEB STACK</span>
-    <div style={{ height: 1, background: 'rgba(56, 189, 248, 0.16)', marginBottom: 12 }} />
-    <span style={{ color: '#F1F5F9', fontSize: 14, fontWeight: 700, marginBottom: 6 }}>Node.js ESM · TypeScript</span>
-    <span style={{ color: '#CBD5E1', fontSize: 12.5, marginBottom: 5 }}>React · Modern CSS Systems</span>
-    <span style={{ color: '#CBD5E1', fontSize: 12.5, marginBottom: 14 }}>REST APIs · WebSockets</span>
-    <span style={{ color: '#7DD3FC', fontSize: 11, fontWeight: 700 }}>arch: zero-bloat</span>
+    <span style={{ color: '#FACC15', fontSize: 10.5, fontWeight: 700, letterSpacing: '1.2px', marginBottom: 8 }}>02 / JS &amp; WEB STACK</span>
+    <div style={{ height: 1, background: 'rgba(234, 179, 8, 0.22)', marginBottom: 11 }} />
+    <span style={{ color: '#FAFAFA', fontSize: 13.5, fontWeight: 700, marginBottom: 6 }}>Node.js ESM · TypeScript</span>
+    <span style={{ color: '#D6D3D1', fontSize: 12, marginBottom: 5 }}>&gt;&gt; React · Terminal Interfaces</span>
+    <span style={{ color: '#D6D3D1', fontSize: 12, marginBottom: 13 }}>&gt;&gt; REST APIs · WebSockets</span>
+    <span style={{ color: '#EAB308', fontSize: 11, fontWeight: 700 }}>arch: zero-bloat</span>
   </div>
 
   <div style={{
     flex: 1,
     display: 'flex',
     flexDirection: 'column',
-    padding: '16px 18px',
-    borderRadius: 12,
-    background: 'rgba(11, 34, 66, 0.45)',
-    border: '1px solid rgba(125, 211, 252, 0.2)'
+    padding: '15px 17px',
+    borderRadius: 6,
+    background: 'rgba(8, 7, 3, 0.9)',
+    border: '1px solid rgba(234, 179, 8, 0.28)'
   }}>
-    <span style={{ color: '#93C5FD', fontSize: 10, fontWeight: 700, letterSpacing: '1.2px', marginBottom: 8 }}>03 / TXHA LANGUAGE</span>
-    <div style={{ height: 1, background: 'rgba(56, 189, 248, 0.16)', marginBottom: 12 }} />
-    <span style={{ color: '#F1F5F9', fontSize: 14, fontWeight: 700, marginBottom: 6 }}>Lexer + Recursive AST</span>
-    <span style={{ color: '#CBD5E1', fontSize: 12.5, marginBottom: 5 }}>Lexical Scope &amp; Closures</span>
-    <span style={{ color: '#CBD5E1', fontSize: 12.5, marginBottom: 14 }}>Pipe |&gt; &amp; Built-in Event Bus</span>
-    <span style={{ color: '#7DD3FC', fontSize: 11, fontWeight: 700 }}>target: CLI · REPL · Web</span>
+    <span style={{ color: '#FACC15', fontSize: 10.5, fontWeight: 700, letterSpacing: '1.2px', marginBottom: 8 }}>03 / TXHA LANGUAGE</span>
+    <div style={{ height: 1, background: 'rgba(234, 179, 8, 0.22)', marginBottom: 11 }} />
+    <span style={{ color: '#FAFAFA', fontSize: 13.5, fontWeight: 700, marginBottom: 6 }}>Lexer + Recursive AST</span>
+    <span style={{ color: '#D6D3D1', fontSize: 12, marginBottom: 5 }}>&gt;&gt; Lexical Scope &amp; Closures</span>
+    <span style={{ color: '#D6D3D1', fontSize: 12, marginBottom: 13 }}>&gt;&gt; Pipe |&gt; &amp; Built-in Event Bus</span>
+    <span style={{ color: '#EAB308', fontSize: 11, fontWeight: 700 }}>target: CLI · REPL · TUI</span>
   </div>
 </div>
 ```
 
-```aura width=204 height=42 inline align=center link="https://wstudios.cc/"
+```aura width=204 height=40 inline align=center link="https://wstudios.cc/"
 <div style={{
   width: '100%',
   height: '100%',
@@ -280,27 +276,16 @@
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    background: 'linear-gradient(135deg, #07152B, #0B2447)',
-    borderRadius: 21,
-    position: 'relative'
+    background: '#090702',
+    borderRadius: 4,
+    border: '1.5px solid #EAB308'
   }}>
-    <svg width="194" height="42" viewBox="0 0 194 42" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="btnGrad1" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#7DD3FC" />
-          <stop offset="50%" stopColor="#1E3A8A" />
-          <stop offset="100%" stopColor="#38BDF8" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="7s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1" y="1" width="192" height="40" rx="20" fill="none" stroke="url(#btnGrad1)" strokeWidth="1.5" />
-    </svg>
-    <span style={{ color: '#E0F2FE', fontSize: 13, fontWeight: 700 }}>wstudios.cc</span>
+    <span style={{ color: '#FACC15', fontSize: 11.5, fontWeight: 700, letterSpacing: '1px' }}>WSTUDIOS.CC</span>
   </div>
 </div>
 ```
 
-```aura width=204 height=42 inline align=center link="https://t.me/txhaweb"
+```aura width=204 height=40 inline align=center link="https://t.me/txhaweb"
 <div style={{
   width: '100%',
   height: '100%',
@@ -315,27 +300,16 @@
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    background: 'linear-gradient(135deg, #07152B, #0B2447)',
-    borderRadius: 21,
-    position: 'relative'
+    background: '#090702',
+    borderRadius: 4,
+    border: '1.5px solid #EAB308'
   }}>
-    <svg width="194" height="42" viewBox="0 0 194 42" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="btnGrad2" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#38BDF8" />
-          <stop offset="50%" stopColor="#0F294A" />
-          <stop offset="100%" stopColor="#7DD3FC" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="7s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1" y="1" width="192" height="40" rx="20" fill="none" stroke="url(#btnGrad2)" strokeWidth="1.5" />
-    </svg>
-    <span style={{ color: '#E0F2FE', fontSize: 13, fontWeight: 700 }}>Telegram @txhaweb</span>
+    <span style={{ color: '#FACC15', fontSize: 11.5, fontWeight: 700, letterSpacing: '1px' }}>TELEGRAM @TXHAWEB</span>
   </div>
 </div>
 ```
 
-```aura width=204 height=42 inline align=center link="https://github.com/godwontsave/txha"
+```aura width=204 height=40 inline align=center link="https://github.com/godwontsave/txha"
 <div style={{
   width: '100%',
   height: '100%',
@@ -350,27 +324,16 @@
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    background: 'linear-gradient(135deg, #07152B, #0B2447)',
-    borderRadius: 21,
-    position: 'relative'
+    background: '#090702',
+    borderRadius: 4,
+    border: '1.5px solid #EAB308'
   }}>
-    <svg width="194" height="42" viewBox="0 0 194 42" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="btnGrad3" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#60A5FA" />
-          <stop offset="50%" stopColor="#1E3A8A" />
-          <stop offset="100%" stopColor="#7DD3FC" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="7s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1" y="1" width="192" height="40" rx="20" fill="none" stroke="url(#btnGrad3)" strokeWidth="1.5" />
-    </svg>
-    <span style={{ color: '#E0F2FE', fontSize: 13, fontWeight: 700 }}>txha Language</span>
+    <span style={{ color: '#FACC15', fontSize: 11.5, fontWeight: 700, letterSpacing: '1px' }}>TXHA REPOSITORY</span>
   </div>
 </div>
 ```
 
-```aura width=204 height=42 inline align=center link="https://godwontsave.github.io/txha/"
+```aura width=204 height=40 inline align=center link="https://godwontsave.github.io/txha/"
 <div style={{
   width: '100%',
   height: '100%',
@@ -385,29 +348,18 @@
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    background: 'linear-gradient(135deg, #0284C7, #1D4ED8)',
-    borderRadius: 21,
-    position: 'relative'
+    background: '#1C1404',
+    borderRadius: 4,
+    border: '1.5px solid #FDE047'
   }}>
-    <svg width="194" height="42" viewBox="0 0 194 42" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="btnGrad4" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#BAE6FD" />
-          <stop offset="50%" stopColor="#0284C7" />
-          <stop offset="100%" stopColor="#7DD3FC" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="6s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1" y="1" width="192" height="40" rx="20" fill="none" stroke="url(#btnGrad4)" strokeWidth="1.5" />
-    </svg>
-    <span style={{ color: '#FFFFFF', fontSize: 13, fontWeight: 700 }}>Live Playground</span>
+    <span style={{ color: '#FEF08A', fontSize: 11.5, fontWeight: 700, letterSpacing: '1px' }}>LIVE PLAYGROUND</span>
   </div>
 </div>
 ```
 
 ### [`txha`](https://github.com/godwontsave/txha) — Pure JS Tree-Walking Interpreter
 
-Designed and implemented from scratch in zero-dependency ESM JavaScript (lexer, recursive-descent AST parser, lexical closures, `|>` pipe operator, `repeat` loops, and an event bus) — [run it live in the browser](https://godwontsave.github.io/txha/).
+Designed and implemented from scratch in zero-dependency ESM JavaScript (lexer, recursive-descent AST parser, lexical closures, `|>` pipe operator, `repeat` loops, and an event bus) — [open the terminal playground](https://godwontsave.github.io/txha/).
 
 ```js
 const dev = "txhaweb"
@@ -429,7 +381,7 @@ emit("fx:ready", 0.01)
   height: '100%',
   fontFamily: 'Inter'
 }}>
-  <span style={{ fontSize: 11.5, color: 'rgba(125, 211, 252, 0.65)', fontWeight: 400, letterSpacing: '0.6px' }}>
+  <span style={{ fontSize: 11.5, color: 'rgba(234, 179, 8, 0.72)', fontWeight: 400, letterSpacing: '0.6px' }}>
     Mersin · FiveM Runtime · Pure JS Tooling · built with readme-aura
   </span>
 </div>
